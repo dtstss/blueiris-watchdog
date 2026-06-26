@@ -1,0 +1,7 @@
+tunnel: <your-tunnel-id>
+credentials-file: C:\blueiris-watchdog\cloudflared\<your-tunnel-id>.json
+
+ingress:
+  - hostname: watchdog.yourdomain.com
+    service: http://localhost:3456
+  - service: http_status:404
